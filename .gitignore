@@ -1,0 +1,10 @@
+# Kompilierte Dateien – werden auf jedem Mac mit bridge/build-app.sh neu gebaut
+bridge/fujibridge
+Filmsimulation Studio.app/
+
+# macOS / Editor
+.DS_Store
+*.swp
+
+# Lokale Claude-Einstellungen
+.claude/settings.local.json

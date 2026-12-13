@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c2925"/><stop offset="1" stop-color="#141210"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b3833"/><stop offset="1" stop-color="#22201d"/>
+    </linearGradient>
+    <radialGradient id="lens" cx="0.42" cy="0.38" r="0.7">
+      <stop offset="0" stop-color="#ffd58a"/><stop offset="0.45" stop-color="#e8a33d"/><stop offset="1" stop-color="#8a4f12"/>
+    </radialGradient>
+    <radialGradient id="glass" cx="0.38" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#4a5d6e"/><stop offset="0.5" stop-color="#1a2128"/><stop offset="1" stop-color="#07090b"/>
+    </radialGradient>
+  <clipPath id="r"><rect x="100" y="100" width="824" height="824" rx="185"/></clipPath>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)"/>
+  <!-- Filmstreifen -->
+  <g opacity="0.9" clip-path="url(#r)">
+    <rect x="100" y="742" width="824" height="96" fill="#e8a33d"/>
+    <g fill="#1a1715">
+      <rect x="150" y="764" width="44" height="52" rx="8"/><rect x="236" y="764" width="44" height="52" rx="8"/>
+      <rect x="322" y="764" width="44" height="52" rx="8"/><rect x="408" y="764" width="44" height="52" rx="8"/>
+      <rect x="494" y="764" width="44" height="52" rx="8"/><rect x="580" y="764" width="44" height="52" rx="8"/>
+      <rect x="666" y="764" width="44" height="52" rx="8"/><rect x="752" y="764" width="44" height="52" rx="8"/>
+      <rect x="838" y="764" width="44" height="52" rx="8"/>
+    </g>
+  </g>
+  <!-- Kamera -->
+  <rect x="210" y="300" width="604" height="390" rx="54" fill="url(#body)" stroke="#55514a" stroke-width="6"/>
+  <path d="M400 300 l40 -78 h144 l40 78 z" fill="#3b3833" stroke="#55514a" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="262" y="262" width="78" height="38" rx="10" fill="#4a463f"/>
+  <rect x="684" y="262" width="78" height="38" rx="10" fill="#4a463f"/>
+  <rect x="210" y="380" width="604" height="16" fill="#191715"/>
+  <circle cx="512" cy="500" r="158" fill="url(#lens)"/>
+  <circle cx="512" cy="500" r="118" fill="#1b1916"/>
+  <circle cx="512" cy="500" r="96" fill="url(#glass)"/>
+  <ellipse cx="478" cy="462" rx="34" ry="22" fill="#ffffff" opacity="0.35" transform="rotate(-30 478 462)"/>
+  <circle cx="740" cy="350" r="20" fill="#e8a33d"/>
+</svg>
