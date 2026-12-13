@@ -1,20 +1,20 @@
-# Filmsimulation Studio für Fujifilm-Kameras
+# Filmsimulation Studio for Fujifilm cameras
 
-Mit diesem Programm erstellst du eigene Filmsimulations-Rezepte, verwaltest sie in einem Archiv und überträgst sie per USB-C auf die Custom-Settings C1–C7 deiner Kamera.
+Create your own film simulation recipes, keep them in a searchable archive and transfer them over USB-C to your camera's custom settings C1–C7.
 
-- **Kameramodell** oben rechts wählen (X-Serie und GFX, von X-T1 bis X-T5/X100VI/GFX100 II). Rezepte nutzen dann nur die Filmsimulationen und Einstellungen, die das Modell hat. Beim Verbinden wird das Modell automatisch erkannt. Rezepte für ein anderes Modell werden beim Bearbeiten oder Übertragen angepasst, und die App zeigt, was sich geändert hat.
-- **Sprache** oben rechts zwischen Deutsch (DE) und Englisch (EN) umschalten.
-- **Eigene Beispielfotos:** Im Genre-Schritt „Fotos ändern“ (oder im Look-Schritt „Eigenes Foto“ / Drag & Drop) ersetzt die Standardfotos dauerhaft für dieses Genre. ↺ bzw. „Standard wiederherstellen“ holt die mitgelieferten Fotos zurück. Die Fotos bleiben nur auf diesem Mac.
+- **Camera model:** pick it at the top right (X series and GFX, from the X-T1 to the X-T5, X100VI and GFX100 II). Recipes then use only the film simulations and settings that model has. When you connect a camera, the model is detected automatically. Recipes made for a different model are adapted when you edit or transfer them, and the app shows what changed.
+- **Language:** switch between German (DE) and English (EN) at the top right.
+- **Your own sample photos:** "Change photos" in the genre step (or "Own photo" / drag & drop in the look step) permanently replaces the default photos for that genre. ↺ or "Restore default" brings back the bundled photos. Your photos stay on your Mac.
 
-## Installation (über Git)
+## Installation (via Git)
 
-Voraussetzungen: ein Mac mit macOS 11 oder neuer, [Google Chrome](https://www.google.com/chrome/) und die Xcode-Befehlszeilenwerkzeuge (einmalig, kostenlos):
+Requirements: a Mac with macOS 11 or later, [Google Chrome](https://www.google.com/chrome/) and the Xcode command line tools (free, one-time install):
 
 ```bash
 xcode-select --install
 ```
 
-Dann im Terminal das Projekt laden und das Start-Programm bauen:
+Then clone the project in Terminal and build the launcher:
 
 ```bash
 git clone https://github.com/StephanHerbe/filmsimulation-studio.git "Filmsimulation Studio"
@@ -22,71 +22,71 @@ cd "Filmsimulation Studio"
 ./bridge/build-app.sh
 ```
 
-Danach liegt im Ordner das Programm **Filmsimulation Studio** mit Kamera-Icon. Es wird auf deinem Mac gebaut und passt deshalb zu Apple-Chip- und Intel-Macs.
-Wichtig: Mit `git clone` laden, nicht über „Download ZIP“ im Browser – sonst blockiert macOS das Programm beim ersten Start (dann Rechtsklick → *Öffnen*).
+The folder now contains the **Filmsimulation Studio** app with a camera icon. It is built on your own Mac, so it works on both Apple silicon and Intel Macs.
+Important: use `git clone`, not "Download ZIP" in the browser. Otherwise macOS blocks the app on first launch (then right-click → *Open*).
 
-Aktualisieren: `git pull` und danach erneut `./bridge/build-app.sh`.
+To update: `git pull`, then run `./bridge/build-app.sh` again.
 
-## Starten
+## Launching
 
-Doppelklick auf **Filmsimulation Studio** (das Programm mit dem Kamera-Icon in diesem Ordner). Es startet im Hintergrund die kleine Kamera-Brücke (lokaler Server) und öffnet die App als eigenes Fenster in Google Chrome.
-Das Programm muss im Projektordner bleiben. Tipp: Zieh das Icon ins Dock, dann startest du es mit einem Klick.
+Double-click **Filmsimulation Studio** (the app with the camera icon in this folder). It starts the small camera bridge (a local server) in the background and opens the app in its own Google Chrome window.
+The app has to stay inside the project folder. Tip: drag the icon to the Dock to launch it with one click.
 
-## Ablauf
+## Workflow
 
-1. **Genre wählen:** Landschaft, Portrait, Street, Architektur, Nacht, Natur, Food oder Reise.
-2. **Look gestalten:** Du siehst drei Beispielfotos. Mit einem Startpunkt und den Reglern für Farbe, Licht und Textur veränderst du den Look.
-   Die App leitet daraus laufend das passende Fuji-Rezept ab: Filmsimulation, Weißabgleich-Shift, Lichter/Schatten, Farbe, Korn, Color Chrome, Schärfe und Klarheit.
-   Oben wählst du die Ansicht: **Rezept**, **Vorher | Nachher** (Teiler ziehen) oder **Original**. Wenn du ein Foto gedrückt hältst, siehst du ebenfalls das Original. **⤢** öffnet eine Großansicht in voller Auflösung. Über „Eigenes Foto“ oder per Drag & Drop kannst du eigene Bilder verwenden.
-3. **Rezept prüfen und speichern:** Hier kannst du jeden Wert noch fein einstellen und Name, Tags und Notizen vergeben. Danach speicherst du ins Archiv oder direkt auf die Kamera.
+1. **Choose a genre:** Landscape, Portrait, Street, Architecture, Night & city, Nature & forest, Food or Travel & everyday.
+2. **Shape the look:** you see three sample photos. Pick a starting point and use the sliders for colour, light and texture to change the look.
+   The app continuously derives the matching Fuji recipe: film simulation, white balance shift, highlights/shadows, colour, grain, Color Chrome, sharpness and clarity.
+   At the top you choose the view: **Recipe**, **Before | After** (drag the divider) or **Original**. Pressing and holding a photo also shows the original. **⤢** opens a full-resolution large view. Use "Own photo" or drag & drop to work with your own images.
+3. **Review and save the recipe:** fine-tune every value and add a name, tags and notes. Then save it to the archive or write it straight to the camera.
 
-## Archiv
+## Archive
 
-Im Archiv kannst du suchen und filtern nach Genre, Filmsimulation, Farbe oder Schwarzweiß, Farbstimmung (warm/kühl), Korn, Tags, Favoriten und „liegt auf der Kamera“. Sortieren geht nach Datum oder Name.
-Jedes Rezept lässt sich bearbeiten, duplizieren, exportieren oder löschen. Die Einstellkarte zeigt alle Werte für die manuelle Eingabe an der Kamera.
+Search and filter by genre, film simulation, colour or black & white, colour mood (warm/cool), grain, tags, favourites and "on the camera". Sort by date or name.
+Every recipe can be edited, duplicated, exported or deleted. The settings card shows all values for entering them manually on the camera.
 
-Das Archiv liegt im lokalen Speicher von Chrome und gehört zur Adresse `localhost:8765`. Sichere es deshalb regelmäßig mit **Alle exportieren** als JSON-Datei. Mit **Importieren** holst du es wieder zurück.
+The archive lives in Chrome's local storage and belongs to the address `localhost:8765`. Back it up regularly with **Export all** as a JSON file; **Import** brings it back.
 
-## Übertragung auf die Kamera
+## Transferring to the camera
 
-Die Übertragung läuft über eine kleine native Mac-Brücke (`bridge/fujibridge`). Das Icon startet sie automatisch. Sie spricht über Apples ImageCaptureCore mit der Kamera, deshalb muss kein Systemdienst beendet werden.
+Transfers run through a small native Mac bridge (`bridge/fujibridge`), which the app icon starts automatically. It talks to the camera via Apple's ImageCaptureCore, so no system service has to be stopped.
 
-1. **USB-Modus der Kamera umstellen (wichtig):** *MENU → Einrichtung → Verbindungs-Einstellung → Verbindungsmodus* auf **USB RAW-KONV./BACKUP-WIEDERH.** stellen. Im Kartenleser- bzw. Foto-Import-Modus sperrt die Kamera die Custom-Settings C1–C7. Die App erkennt das und zeigt einen Hinweis.
-2. Kamera mit einem USB-C-**Datenkabel** anschließen und einschalten.
-3. X Acquire und X RAW Studio schließen.
-4. Im Tab **Kamera** auf „Kamera verbinden“ klicken. Die App liest danach C1–C7 aus. Wähle Rezept und Slot und klicke auf „Auf Kamera schreiben“.
+1. **Set the camera's USB mode (important):** *MENU → SET UP → CONNECTION SETTING → CONNECTION MODE* → **USB RAW CONV./BACKUP RESTORE**. In card reader / photo import mode the camera locks custom settings C1–C7. The app detects this and shows a hint.
+2. Connect the camera with a USB-C **data cable** and switch it on.
+3. Quit X Acquire and X RAW Studio.
+4. In the **Camera** tab click "Connect camera". The app then reads C1–C7. Choose a recipe and a slot and click "Write to camera".
 
-Bevor ein Slot überschrieben wird, sichert die App seinen bisherigen Inhalt. Du kannst ihn unter „Slot-Sicherungen“ wiederherstellen. Nach dem Schreiben liest die App jeden Wert zurück und prüft ihn.
-Vorhandene Slots kannst du auch **ins Archiv übernehmen**.
+Before a slot is overwritten, the app backs up its previous contents; you can restore it under "Slot backups". After writing, the app reads every value back and verifies it.
+You can also copy existing slots **to the archive**.
 
-Das Protokoll der Brücke steht in `~/Library/Logs/FujiBridge.log`. Nach Änderungen am Swift-Code baut `bridge/build-app.sh` Brücke und Start-Programm neu.
+The bridge log is at `~/Library/Logs/FujiBridge.log`. After changing the Swift code, `bridge/build-app.sh` rebuilds the bridge and the launcher.
 
-> **Wichtig:** Fujifilm dokumentiert diese Schnittstelle nicht offiziell. Die Eigenschafts-Codes stammen aus dem Open-Source-Projekt [FilmKit](https://github.com/eggricesoy/filmkit) (MIT-Lizenz). Das Projekt wurde auf der X100VI getestet, für die X-T5 gilt es als „wahrscheinlich kompatibel“. Die Nutzung erfolgt auf eigenes Risiko.
+> **Important:** Fujifilm does not officially document this interface. The property codes come from the open-source project [FilmKit](https://github.com/eggricesoy/filmkit) (MIT licence). Use at your own risk.
 
-**Modelle:** Auf der X-T5 getestet, auf X-Processor-5-Modellen (X-H2/H2S, X-S20, X100VI, X-T50, X-M5, X-E5, GFX100 II …) dieselbe Schnittstelle. Bei X-Trans IV und III prüft die App beim Verbinden, ob C1–C7 zugänglich sind. X-Trans-II-Modelle können keine Rezepte per USB empfangen – dort zeigt die App die Einstellkarte zum Eintippen.
+**Models:** tested on the X-T5; X-Processor 5 models (X-H2/H2S, X-S20, X100VI, X-T50, X-M5, X-E5, GFX100 II …) use the same interface. For X-Trans IV and III models the app checks on connect whether C1–C7 are accessible. X-Trans II models cannot receive recipes over USB; for those the app shows the settings card for manual entry.
 
-## Hinweise zur Vorschau
+## About the preview
 
-Die Vorschau bildet die Charakteristik der Filmsimulationen nur annähernd nach. Die Kamera-JPEGs sehen etwas anders aus. Für die Wirkung von Schärfe, Klarheit, Rauschunterdrückung und Dynamikbereich gibt es keine Vorschau.
-Die Beispielfotos stammen von Unsplash und brauchen eine Internetverbindung. Ohne Internet zeigt die App Ersatzbilder.
+The preview only approximates the character of the film simulations; the camera's JPEGs look somewhat different. There is no preview for sharpness, clarity, noise reduction or dynamic range.
+The sample photos come from Unsplash and need an internet connection. Without internet the app shows placeholder images.
 
-## Dateien
+## Files
 
-| Datei | Inhalt |
+| File | Contents |
 |---|---|
-| `js/recipe.js` | Rezept-Modell, Ableitung Look → Rezept |
-| `js/cameras.js` | Kameramodelle, Ausstattung, Modellerkennung, Anpassung von Rezepten |
-| `js/photos.js` | Eigene Genre-Fotos (IndexedDB) |
-| `js/i18n.js`, `js/i18n-en.js` | Sprachumschaltung und englische Texte |
-| `js/render.js` | Vorschau-Engine |
-| `js/genres.js` | Genres, Beispielfotos, Startpunkte |
-| `js/archive.js` | Archiv, Filter, Export/Import, Slot-Sicherungen |
-| `js/ptp.js` | PTP-Client (spricht über die Mac-Brücke mit der Kamera) |
-| `js/camera.js` | Lesen und Schreiben der Custom-Slots C1–C7 |
-| `js/app.js` | Oberfläche |
-| `bridge/FujiBridge.swift` | Native Mac-Brücke: liefert die App aus und reicht PTP-Befehle an die Kamera durch |
-| `bridge/launcher.applescript`, `bridge/build-app.sh` | Start-Programm mit Icon |
+| `js/recipe.js` | Recipe model, look → recipe derivation |
+| `js/cameras.js` | Camera models, features, model detection, recipe adaptation |
+| `js/photos.js` | Your own genre photos (IndexedDB) |
+| `js/i18n.js`, `js/i18n-en.js` | Language switching and English texts |
+| `js/render.js` | Preview engine |
+| `js/genres.js` | Genres, sample photos, starting points |
+| `js/archive.js` | Archive, filters, export/import, slot backups |
+| `js/ptp.js` | PTP client (talks to the camera through the Mac bridge) |
+| `js/camera.js` | Reading and writing custom slots C1–C7 |
+| `js/app.js` | User interface |
+| `bridge/FujiBridge.swift` | Native Mac bridge: serves the app and passes PTP commands to the camera |
+| `bridge/launcher.applescript`, `bridge/build-app.sh` | Launcher app with icon |
 
-## Datenschutz
+## Privacy
 
-Rezepte, Slot-Sicherungen, Einstellungen und eigene Fotos werden nur lokal in Chrome auf deinem Mac gespeichert – nicht im Projektordner und nicht im Git-Repository.
+Recipes, slot backups, settings and your own photos are stored only locally in Chrome on your Mac – not in the project folder and not in the Git repository.
